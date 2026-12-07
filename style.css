@@ -1,0 +1,11 @@
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;height:100dvh;overflow:hidden;overscroll-behavior:none}
+body{background:radial-gradient(ellipse at 50% 45%,#5a1a3f 0%,#2a0a20 55%,#12040e 100%);font-family:'Cormorant Garamond',Georgia,serif;color:#ffd9e6}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+.glow{position:fixed;left:50%;top:46%;width:80vmin;height:80vmin;border-radius:50%;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(255,150,195,.38),rgba(255,150,195,0) 65%);pointer-events:none;transition:transform .2s ease-out}
+.intro{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;text-align:center;animation:introFade 2.2s ease forwards}
+.intro h1{margin:0;font-weight:300;font-size:clamp(2.6rem,9vw,5.5rem);letter-spacing:.18em;text-shadow:0 0 30px rgba(255,140,190,.6)}
+.intro p{margin:.4rem 0 0;font-style:italic;font-size:clamp(1rem,3vw,1.5rem);letter-spacing:.12em;opacity:.85}
+@keyframes introFade{0%{opacity:0;transform:scale(.96)}25%{opacity:1;transform:scale(1)}70%{opacity:1}100%{opacity:0;visibility:hidden}}
+.hint{position:fixed;bottom:calc(3vh + env(safe-area-inset-bottom,0px));padding:0 1rem;left:0;right:0;text-align:center;letter-spacing:.14em;font-size:clamp(.85rem,3.4vw,1.05rem);opacity:0;pointer-events:none;animation:hint 1.5s ease 13.6s forwards}
+@keyframes hint{to{opacity:.6}}
